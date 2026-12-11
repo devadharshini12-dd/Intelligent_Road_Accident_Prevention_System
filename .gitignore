@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.onnx
+.streamlit/
+.DS_Store
+roadguard_*.mp4
+roadguard_*.csv
